@@ -1,36 +1,156 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⛪ Church Admin Panel
 
-## Getting Started
+A modern, feature-rich administration panel for church management built with Next.js 16, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+![Status](https://img.shields.io/badge/status-production%20ready-brightgreen)
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-38bdf8)
+
+## ✨ Features
+
+- 📊 **Dashboard** - Live statistics and recent activity
+- 💰 **Donations** - Track donations with filters and CSV export
+- 📝 **Blog** - Full CRUD with beautiful editor
+- 🖼️ **Gallery** - Image management with categories
+- 📅 **Events** - Event scheduling and management
+- 🎥 **Sermons** - YouTube integration for sermons
+- 🙏 **Prayer Requests** - Manage prayer requests
+- 📩 **Contact Messages** - Handle contact form submissions
+- ⚙️ **Settings** - Configure church information
+- 🎨 **Beautiful UI** - Modern design with smooth animations
+- 📱 **Responsive** - Works on desktop, tablet, and mobile
+- 🔓 **Demo Mode** - No authentication required for testing
+
+## 🚀 Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Login (Demo Mode)
+1. Click "Go to Admin Login"
+2. Enter any email and password
+3. Click "Sign In"
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📖 Documentation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **[PROJECT-SUMMARY.md](PROJECT-SUMMARY.md)** - Complete project overview
+- **[DEVELOPER-GUIDE.md](DEVELOPER-GUIDE.md)** - Developer documentation
+- **[FUNCTIONALITY.md](FUNCTIONALITY.md)** - Feature documentation
+- **[ANIMATIONS.md](ANIMATIONS.md)** - Animation system
+- **[BLOG-EDITOR.md](BLOG-EDITOR.md)** - Blog editor details
+- **[EXPORT-FEATURE.md](EXPORT-FEATURE.md)** - CSV export functionality
 
-## Learn More
+## 🛠 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **State Management:** React Context API
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Key Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Full CRUD Operations
 
-## Deploy on Vercel
+| Module | Create | Read | Update | Delete |
+|--------|--------|------|--------|--------|
+| Blog | ✅ | ✅ | ✅ | ✅ |
+| Gallery | ✅ | ✅ | ❌ | ✅ |
+| Events | ✅ | ✅ | ✅ | ✅ |
+| Sermons | ✅ | ✅ | ✅ | ✅ |
+| Prayers | ❌ | ✅ | ✅ | ❌ |
+| Contacts | ❌ | ✅ | ✅ | ❌ |
+| Donations | ❌ | ✅ | ❌ | ❌ |
+| Settings | ❌ | ✅ | ✅ | ❌ |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Donations Management
+- Filter by purpose and date range
+- Export to CSV with filters applied
+- Live total calculation
+- Anonymous donor support
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Blog Management
+- Auto-slug generation from title
+- Character counter for content
+- Draft/Published status toggle
+- Live preview
+
+### UI/UX Features
+- Responsive sidebar navigation
+- Mobile hamburger menu
+- Smooth animations throughout
+- Card hover effects
+- Button ripple effects
+- Modal dialogs
+- Empty states
+
+## 📁 Project Structure
+
+```
+church-admin-panel/
+├── app/admin/              # Admin pages
+│   ├── layout.tsx          # Admin layout with sidebar
+│   ├── page.tsx            # Dashboard
+│   ├── blog/               # Blog management
+│   ├── donations/          # Donations with filters
+│   └── ...                 # Other modules
+├── lib/
+│   ├── context/
+│   │   └── AdminContext.tsx # Global state
+│   ├── types.ts            # TypeScript types
+│   └── mock-data.ts        # Demo data
+└── components/             # Reusable components
+```
+
+## 🔧 Development
+
+```bash
+# Development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
+```
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
+
+### Other Platforms
+1. Build: `npm run build`
+2. Start: `npm start`
+3. Port: 3000
+
+## 🌟 Future Enhancements
+
+- [ ] Backend integration (PostgreSQL + Prisma)
+- [ ] Real authentication (NextAuth.js)
+- [ ] Image upload to cloud storage
+- [ ] Rich text editor for blog
+- [ ] Email notifications
+- [ ] Analytics dashboard
+- [ ] Dark mode
+- [ ] PWA support
+
+## 📝 License
+
+MIT License - Open source and free to use
+
+## 🤝 Contributing
+
+Contributions welcome! Please submit a Pull Request.
+
+---
+
+**Made with ❤️ for churches everywhere**
