@@ -24,3 +24,79 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Fix input text visibility */
+input,
+textarea,
+select {
+  color: #111827 !important; /* gray-900 - dark text */
+  background-color: white !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af !important; /* gray-400 - lighter placeholder */
+}
+
+/* Specific input types */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="url"],
+input[type="date"],
+input[type="search"],
+input[type="number"],
+textarea,
+select {
+  color: #111827 !important;
+  background-color: white !important;
+}
+
+/* Ensure focus state maintains visibility */
+input:focus,
+textarea:focus,
+select:focus {
+  color: #111827 !important;
+  background-color: white !important;
+}
+
+/* Option elements in select - CRITICAL FIX */
+select option {
+  color: #111827 !important;
+  background-color: white !important;
+  padding: 8px !important;
+}
+
+/* Selected option */
+select option:checked {
+  background-color: #3b82f6 !important;
+  color: white !important;
+}
+
+/* Hover state for options */
+select option:hover {
+  background-color: #dbeafe !important;
+  color: #111827 !important;
+}
+
+/* Force select dropdown to show properly */
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari and Opera */
+}
