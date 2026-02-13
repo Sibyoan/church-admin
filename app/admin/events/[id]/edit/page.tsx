@@ -3,14 +3,7 @@ import { useState, useEffect } from 'react';
 import { useRouter, useParams } from 'next/navigation';
 import { doc, getDoc, updateDoc } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
-
-interface Event {
-  id: string;
-  title: string;
-  description: string;
-  date: string;
-  createdAt: string;
-}
+import { Event } from '@/lib/types';
 
 export default function EditEventPage() {
   const router = useRouter();
